@@ -9,7 +9,7 @@ I am Stefanie Viernes, with a flair for coding and database management. I thrive
 
 **BS Information Technology**  
 New Era University  
-2021 – Present
+2025 – Present
 
 ## 🏅 Certifications
 
